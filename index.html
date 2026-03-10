@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Simples</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding-top: 100px;
+    }
+
+    
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 90px;
+      background-color: rgb(255, 187, 1);
+      border: 3px solid black;
+      text-align: center;
+      line-height: 90px;
+      font-size: 28px;
+      font-weight: bold;
+      z-index: 10;
+    }
+
+    
+    aside {
+      position: absolute;
+      top: 120px;
+      left: 20px;
+      width: 220px;
+      min-height: 520px;
+      background-color: limegreen;
+      border: 3px solid black;
+      padding: 20px;
+      z-index: 5;
+    }
+
+    aside h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    aside ul {
+      list-style: none;
+    }
+
+    aside ul li {
+      margin-bottom: 15px;
+      background-color: white;
+      padding: 10px;
+      border: 2px solid black;
+    }
+
+    
+    .extra {
+      position: absolute;
+      top: 120px;
+      right: 20px;
+      width: 220px;
+      min-height: 520px;
+      background-color: rgb(2, 141, 255);
+      border: 3px solid black;
+      padding: 20px;
+      z-index: 4;
+    }
+
+    .extra h3 {
+      margin-bottom: 15px;
+    }
+
+    .extra input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 2px solid black;
+    }
+
+    .extra button {
+      margin-top: 12px;
+      padding: 10px 15px;
+      border: 2px solid black;
+      background-color: rgb(255, 0, 0);
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    
+    main {
+      margin-top: 20px;
+      margin-left: 270px;
+      margin-right: 270px;
+      padding: 40px;
+      min-height: 520px;
+      background-color: #efe68a;
+      border: 3px solid black;
+      position: relative;
+      z-index: 1;
+    }
+
+    main h1 {
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    main p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .card {
+      background-color: #ff0000;
+      border: 2px solid black;
+      padding: 30px;
+      margin-top: 30px;
+      width: 400px;
+      min-height: 220px;
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+    }
+
+    
+    footer {
+      margin: 20px;
+      padding: 40px;
+      background-color: pink;
+      border: 3px solid black;
+      text-align: center;
+      font-weight: bold;
+      font-size: 22px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Cabeçalho Fixo (Flamengo 40 vezes campeão Carioca)
+  </header>
+
+  <aside>
+    <h2>Navegação</h2>
+    <ul>
+      <li> Flamengo</li>
+      <li>Ganhou</li>
+      <li>Maior</li>
+      <li>do</li>
+      <li>Rio de janeiro</li>
+    </ul>
+  </aside>
+
+  <div class="extra">
+    <h3>Perguntas?</h3>
+    <p>Procure:</p>
+    <input type="text" placeholder="Maior do RJ? SIM">
+    <button>Buscar</button>
+  </div>
+
+  <main>
+    <h1>Flamengo Campeão Carioca 2026</h1>
+    <p>
+      No dia 08/03/2026 o Clube de Regatas Flamengo se consagrou campeão do campeonato Carioca de 2026, por uma vitoria nos penaltis por 5X4 em cima do Fluminense
+    </p>
+
+    <div class="card">
+      <h3>Em Destaque temos:</h3>
+      <p>
+       Flamengo foi campeao nos penaltis com o goleiro Augustin Rossi pegando 2 penaltis.
+       Gols de Jorginho, Lucas Paqueta, Leo Ortiz, Leo Pereira e Everton Cebolinha
+      </p>
+    </div>
+    <div class="card">
+      <h3>E para variar</h3>
+      <p>
+        A torcida do Flamengo fez uma grande festa e empurrou o time até o título.
+        Mais uma conquista para a história do maior clube do Brasil.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+   Rodapé (Colocar qualquer informação afirmando que o Flamengo é o maior time do Brasil)
+  </footer>
+
+</body>
+</html>
